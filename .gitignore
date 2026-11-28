@@ -1,0 +1,16 @@
+build*/
+*.pro.user
+*.pro.user.*
+*.autosave
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+Makefile*
+.qmake.stash
+.vscode/
+.idea/
