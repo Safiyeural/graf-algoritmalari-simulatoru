@@ -22,7 +22,7 @@ C++17 ve Qt Framework (`QPainter`, `QTimer`, `Qt Widgets`) kullanılarak gelişt
 ## Kurulum ve Çalıştırma
 1. Depoyu bilgisayarınıza klonlayın:
    ```bash
-   git clone https://github.com/Safiyeural/graf-algoritma-simülatörü.git
-   cd graf-algoritma-simülatörü
+   git clone https://github.com/Safiyeural/graf-algoritma-simulatoru.git
+   cd graf-algoritma-simulatoru
    ```
 2. `graf_simulatoru.pro` dosyasını **Qt Creator** ile açın, kit yapılandırmasını onaylayın (**Configure Project**) ve **Run** (`Ctrl + R`) ile derleyip çalıştırın.
